@@ -1,0 +1,34 @@
+#!/bin/sh
+
+cat <<EOF >/dev/null
+
+Print the factorial of the given integer number n. The factorial of n is equal to 1·2·...·n.
+
+Input
+The only line contains n (1 ≤ n ≤ 10).
+
+Output
+Print the factorial of n.
+
+Examples
+
+Input
+3
+
+Output
+6
+
+Input
+5
+
+Output
+120
+
+EOF
+
+factorial() {
+	seq -s '*' 1 "$1" | bc
+}
+
+factorial 3
+factorial 5
